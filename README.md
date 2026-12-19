@@ -45,16 +45,6 @@ Hugging Face: https://huggingface.co/furged
 
 
 
-<br>
-
-
-<div align="center">
-
-
-
-[LinkedIn](https://linkedin.com/in/anushka-shakya-profile) - [Email](mailto:anushkashakyacse@gmail.com) - [Hugging Face](https://huggingface.co/furged)
-
-</div>
 
 
 
