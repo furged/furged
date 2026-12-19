@@ -1,13 +1,13 @@
 
 
 ```bash
-'anushka@github:~$' whoami
+'furged@github:~$' whoami
 Anushka Shakya
 
-'anushka@github:~$' cat about.txt
+'furged@github:~$' cat about.txt
 I explore machine learning, language models, and the weird edges of AI.
 
-'anushka@github:~$' ls skills/
+'furged@github:~$' ls skills/
 Python
 C++
 SQL
@@ -22,6 +22,6 @@ Git
 GitHub
 Jupyter
 
-'anushka@github:~$' _
+'furged@github:~$' _
 ```
 
